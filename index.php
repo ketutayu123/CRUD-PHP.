@@ -380,7 +380,7 @@ if ($jumlahData > 0 && $filter_error == '') {
                                             <img
                                                 class="barcode-img"
                                                 alt="barcode"
-                                                src="barcode.php?codetype=Code128&size=15&text=<?= urlencode($barang['barcode']); ?>&print=true"
+                                                src="barcode.php?codetype=code128&size=15&text=<?= urlencode($barang['barcode']); ?>&print=true"
                                             >
 
                                         <?php else : ?>

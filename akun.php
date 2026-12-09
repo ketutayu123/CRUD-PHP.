@@ -178,7 +178,7 @@ if (isset($_POST['ubah'])) {
                             <option value="">-- Pilih Level --</option>
                             <option value="1">Admin</option>
                             <option value="2">Operator Barang</option>
-                            <option value="3">Operator Mahasiswa</option>
+                            <option value="3">Operator Siswa</option>
                         </select>
                     </div>
 

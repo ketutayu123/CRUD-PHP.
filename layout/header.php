@@ -137,7 +137,7 @@ $halaman = basename($_SERVER['PHP_SELF']);
             >
 
             <span class="brand-text font-weight-light">
-                CRUD PHP
+                EduManage
             </span>
 
         </a>
